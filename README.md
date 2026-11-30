@@ -44,3 +44,8 @@
 - **Android Gradle Plugin (AGP) 9.1.1**
 - **Gradle 9.3.1**
 - **Arquitetura MVVM** com `StateFlow` e Coroutines
+
+
+## Estado de validação — auditoria FONTES AI (30/11/2026)
+
+O projecto é uma aplicação Android Kotlin/Jetpack Compose com motor de simulação local. A validação CI actual consultada falhou porque o workflow depende de um `debug.keystore` ausente. Não adicionar nem commitar keystores privados para contornar o problema. Branches antigas de correcção de signing não estão alinhadas com a `main` actual e não devem ser consideradas patches prontos sem rebase/revisão. Não foi identificada integração confirmada com agentes remotos nesta auditoria.
