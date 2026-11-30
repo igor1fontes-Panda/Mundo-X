@@ -1,0 +1,22 @@
+# Gradle caches and build outputs
+.gradle/
+**/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+local.properties
+
+# Native build outputs
+.externalNativeBuild/
+.cxx/
+captures/
+.kotlin/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Signing material (never commit release credentials)
+*.jks
+*.keystore
