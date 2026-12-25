@@ -1,5 +1,7 @@
 # Mundo Aberto 🌍
 
+> Estado (25/12/2026): app Android em Kotlin/Jetpack Compose, sem alterações desde 01/12/2026. Não confundir com o projecto web `mundo-aberto-X`.
+
 **Mundo Aberto** é uma simulação social autônoma e interativa para Android desenvolvida em **Kotlin** e **Jetpack Compose**, inspirada na arquitetura dos *Generative Agents* (Stanford/Google) e no *AI Town* (MIT).
 
 ---
